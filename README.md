@@ -38,6 +38,7 @@ El workflow [deploy.yml](./.github/workflows/deploy.yml) se ejecuta al hacer
 El workflow:
 
 1. Construye la imagen Docker.
+   La imagen se construye explícitamente para `linux/amd64`, compatible con Render.
 2. Publica las etiquetas `latest` y el SHA del commit en Docker Hub.
 3. Inicia un despliegue en Render y espera hasta que quede `live`.
 
